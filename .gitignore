@@ -1,0 +1,35 @@
+# IDE related files
+__history/
+docs/
+setupinno/
+Win32/
+Win64/
+*.win
+*.ddp
+*.ddsk
+# Build output files
+*.exe
+*.dll
+*.bpl
+*.dcp
+*.ocx
+*.tds
+*.map
+*.csm
+*.drc
+
+# Generated intermediate files
+*.obj
+*.res
+*.dcu
+*.cfg
+*.identcache
+*.stat
+*.local
+*.vlb
+*.tlb
+*.deployproj
+
+# Backup files
+*.~*
+*.bak
